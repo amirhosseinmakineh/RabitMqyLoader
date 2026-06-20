@@ -1,0 +1,6 @@
+@RabitMqLoader_HostAddress = http://localhost:5165
+
+GET {{RabitMqLoader_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
